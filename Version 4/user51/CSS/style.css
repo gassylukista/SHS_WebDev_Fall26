@@ -1,37 +1,98 @@
+* {
+    box-sizing: border-box;
+    font-kerning: normal;
+}
+
 .button {
-	background-color: #4CAF50;
-	border: none;
-	color: white;
-	padding: 20px;
-	text-align: center;
-	text-decoration: none;
-	display: inline-block;
-	font-size: 16px;
-	margin: 4px 2px;
-	cursor: pointer;
+    background-color: #4CAF50;
+    border: none;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
 }
 
-.button1 {
-	border-radius: 8px;
+.button-rounded {
+    border-radius: 8px;
 }
 
-.button2 {
-	border-radius: 30%;
+.button-pill {
+    border-radius: 999px;
 }
 
 .red {
-	background-color: #ff0000;
+    background-color: #ff0000;
 }
 
-td{
-	padding:20px;
+td {
+    padding: 20px;
 }
 
-table{
-	margin-left: auto;
-	margin-right: auto;
+table {
+    margin-left: auto;
+    margin-right: auto;
 }
 
-h1, h2, h3, h4, h5, h6{
-	text-align:center;
+h1, h2, h3, h4, h5, h6 {
+    text-align: center;
+}
+
+.button-outline {
+    background-color: white;
+    color: #184680;
+    border: 2px solid currentColor;
+}
+
+.button-raised {
+    background-color: #543689;
+    border-radius: 8px;
+    box-shadow: 0 4px 0 #30204f;
+}
+
+.button-ticket {
+    background-color: #87400d;
+    border: 2px dashed white;
+    letter-spacing: 0.06em;
+}
+
+.title {
+    color: red;
+    font-family: 'Trebuchet MS', sans-serif;
+}
+
+.title-large {
+    font-size: 2rem;
+}
+
+.title-small {
+    font-size: 0.5rem;
+}
+
+#morecontent {
+    background-color: yellow;
+}
+
+#hireButtons {
+    background-color: #f1f5fa;
+    border: 1px solid #c1cedc;
+}
+
+#hireButtons td,
+#footerTable td {
+    padding: clamp(2px, 1vw, 12px);
+    text-align: center;
+}
+
+#hireButtons .button {
+    padding: 0.65em clamp(4px, 1.5vw, 20px);
+}
+
+#footerTable {
+    background-color: #203047;
+    color: white;
+    border-top: 3px solid #799bbc;
 }
