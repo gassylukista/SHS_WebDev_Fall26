@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
 <!--Version 4.0
-        Name:
-        Date Completed:
+        Name: Lucas Tippie
+        Date Completed: December 3, 2026
     -->
 
 <head>
@@ -41,6 +41,46 @@
             text-align: center;
         }
         
+        #knowledge > * {
+            border: 3px red solid;
+            margin-bottom: 8px;
+            padding: 8px;
+        }
+
+        p + * {
+            background-color: #ffff00;
+        }
+
+        #knowledge > li > ul > li::marker {
+            color: red;
+            content: "😜 ";
+        }
+
+        #knowledge > li > ul > li:first-child {
+            font-weight: bold;
+        }
+
+        .practice {
+            display: inline-block;
+            margin: 1rem 0;
+            padding: .5rem;
+            cursor: pointer;
+        }
+
+        .practice input:focus-visible {
+            outline: 3px solid #174eb6;
+            outline-offset: 2px;
+        }
+
+        .practice input:checked + span {
+            color: #146137;
+            text-decoration: line-through;
+        }
+
+        #rainbow td:hover {
+            background-color: black;
+        }
+
         #rainbow {
             width: 100%;
         }
@@ -86,12 +126,12 @@
 
     <main class="container-fluid mt-3">
 
-        <h1 class="text-left my-3 title" tabindex="0">Check out my work!</h1>
+        <h1 class="text-left my-3 title" tabindex="0">Lucas Tippie’s Portfolio</h1>
         <!-- Edit this line for the title of your page -->
 
         <!--↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ Put your content below this line ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓-->
         <h3 id="topHeading">I'm a Web Developer</h3>
-        <div id="knowledge">
+        <ul id="knowledge">
             <li>CSS
                 <ul>
                     <li>Classes</li>
@@ -106,15 +146,18 @@
                     <li>Nav Bar</li>
                 </ul>
             </li>
+        </ul>
+        <div class="intro">
+            <p>
+                These are the things I know in the <strong>WEB DEVELOPMENT</strong> <u>world</u>.
+            </p>
+            <p>
+                I will use my knowledge to create an amazing website for you and your needs.
+            </p>
         </div>
-        <p>
-            These are the things I know in the <strong>WEB DEVELOPMENT</strong> <u>world</u>.
-        </p>
-        <p>
-            I will use my knowledge to create an amazing website for you and your needs.
-        </p>
+        <label class="practice"><input type="checkbox"> <span>Finished practicing CSS</span></label>
         <div>
-            <table id="rainbow">
+            <table id="rainbow" aria-label="Rainbow color swatches">
                 <tr>
                     <td class="background-red">
                     </td>
